@@ -1,0 +1,14 @@
+name: fuel-poverty
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pandas
+  - numpy
+  - matplotlib
+  - plotly
+  - dash
+  - dash-bootstrap-components
+  - jupyter
+  - ipykernel
